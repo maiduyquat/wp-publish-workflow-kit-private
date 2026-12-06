@@ -14,7 +14,7 @@ Mở Codex tại folder làm việc của bạn và gửi nguyên prompt này:
 
 ```text
 Hãy cài WP Publish Workflow Kit từ:
-https://github.com/LongDZ1204/wp-publish-workflow-kit
+https://github.com/maiduyquat/wp-publish-workflow-kit-private
 
 Hãy setup project cho website [điền tên website/domain].
 Chỉ cài và chạy kiểm tra read-only, chưa tạo hoặc cập nhật bài trên WordPress.
