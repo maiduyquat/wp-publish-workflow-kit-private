@@ -8,7 +8,7 @@
       "name": "wp-publish-workflow-kit",
       "source": {
         "source": "url",
-        "url": "https://github.com/LongDZ1204/wp-publish-workflow-kit.git",
+        "url": "https://github.com/maiduyquat/wp-publish-workflow-kit-private.git",
         "ref": "main"
       },
       "policy": {
