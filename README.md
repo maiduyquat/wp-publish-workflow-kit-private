@@ -47,7 +47,7 @@ Open Codex in your working folder and send:
 
 ```text
 Hãy cài WP Publish Workflow Kit từ:
-https://github.com/LongDZ1204/wp-publish-workflow-kit
+https://github.com/maiduyquat/wp-publish-workflow-kit-private
 
 Setup project cho [website/domain]. Chỉ scaffold trước; chưa ghi WordPress.
 Tôi sẽ copy templates/wp-publish.env.example thành wp-credentials.env ở root một lần,
