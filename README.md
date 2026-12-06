@@ -42,7 +42,7 @@ Open Codex in your working folder and send:
 
 ```text
 Hãy cài WP Publish Workflow Kit từ:
-https://github.com/LongDZ1204/wp-publish-workflow-kit
+https://github.com/maiduyquat/wp-publish-workflow-kit-private
 
 Setup project cho [website/domain]. Chỉ scaffold và chạy site scan read-only; chưa ghi WordPress.
 Credential dùng user riêng, lưu trong .env.wp-publish và không nhận password qua chat.
